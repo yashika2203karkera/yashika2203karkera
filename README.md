@@ -6,8 +6,9 @@
 
 ## 👋 About Me
 
--I am a Computer Science Student with a strong interest in Software Development and Problem Solving  
--I enjoy building Web Applications and improving my Programming Skills.
+-💻 I am a Computer Science Student specializing in Backend Development.
+-☕ Actively learning Java and building robust server-side architectures.
+-🚀 Passionate about software development, database design, and algorithmic problem-solving.
 
 ---
 
